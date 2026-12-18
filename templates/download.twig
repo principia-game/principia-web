@@ -4,7 +4,7 @@
 {% set description = "Download the latest version of Principia for Windows, Linux, Android and more." %}
 
 
-{% set version = '2026.10.22' %}
+{% set version = '2026.12.18' %}
 {% set dlurl = 'https://github.com/Bithack/principia/releases/download/'~ version %}
 
 	{% block content %}
@@ -73,6 +73,8 @@
 
 	<hr>
 
+	<h3>32-bit builds</h3>
+
 	<div class="download-btns">
 		<a class="download-btn primary" href="{{ dlurl }}/principia_{{ version }}_win32.exe">
 			<span class="btn-icon">{{ icon("download") }}</span>
@@ -87,6 +89,30 @@
 			<span class="btn-content">
 				<strong>Portable version</strong>
 				<small>32-bit - For older devices</small>
+			</span>
+		</a>
+	</div>
+
+	<hr>
+
+	<h3>ARM64 builds</h3>
+
+	<p>Note: Windows ARM64 builds are experimental as we do not have access to any Windows on Arm devices for testing. Please let us know how well they work.</p>
+
+	<div class="download-btns">
+		<a class="download-btn primary" href="{{ dlurl }}/principia_{{ version }}_winarm64.exe">
+			<span class="btn-icon">{{ icon("download") }}</span>
+			<span class="btn-content">
+				<strong>Installer version</strong>
+				<small>ARM64 - For Windows on Arm devices</small>
+			</span>
+		</a>
+
+		<a class="download-btn" href="{{ dlurl }}/principia_{{ version }}_winarm64.7z">
+			<span class="btn-icon">{{ icon("download") }}</span>
+			<span class="btn-content">
+				<strong>Portable version</strong>
+				<small>ARM64 - For Windows on Arm devices</small>
 			</span>
 		</a>
 	</div>
@@ -200,14 +226,13 @@
 					</span>
 				</a>
 
-				{#
 				<a class="download-btn" href="{{ dlurl }}/principia_{{ version }}_aarch64.AppImage">
 					<span class="btn-icon">{{ icon("download") }}</span>
 					<span class="btn-content">
 						<strong>AppImage</strong>
 						<small>aarch64 - for glibc-based distributions released ~2021 & onward</small>
 					</span>
-				</a>#}
+				</a>
 			</div>
 
 			<p class="download-note">

@@ -237,6 +237,7 @@ $pagename = match ($id) {
 	223 => "8-splitter",
 	224 => "Ladder_Step",
 	225 => "Mini_Spikebot",
+	226 => "Plastic_Ball",
 	default => null
 };
 
